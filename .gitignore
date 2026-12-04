@@ -29,6 +29,8 @@ classes/
 *.jar
 *.war
 *.local
+# 温湿核验场景脚本的临时打包产物
+frontend/verify/*.bundle.mjs
 
 # ===== 包管理器 / 构建缓存 =====
 .npm/

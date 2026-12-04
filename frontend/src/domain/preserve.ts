@@ -4,8 +4,8 @@ export const MODULE = 'preserve'
 export const ENTITY = '保存条件'
 export const NAME = '保存条件'
 export const OPERATION_TERM = "条件确认"
-export const FIELDS = ["条件编号", "温度范围", "湿度范围", "适用样品", "负责人", "附注"]
-export const REQUIRED_FIELDS = ["条件编号", "温度范围", "湿度范围"]
+export const FIELDS = ["条件编号", "温度范围", "湿度范围", "适用样品", "生效时间", "失效时间", "负责人", "附注"]
+export const REQUIRED_FIELDS = ["条件编号", "温度范围", "湿度范围", "生效时间"]
 export const STATUS_ORDER = ["草稿", "待确认", "已确认", "已撤回"]
 export const ACTION_RULES: Record<string, string> = {"条件确认": "已确认", "提交确认": "待确认", "撤回记录": "已撤回"}
 
